@@ -1,0 +1,17 @@
+# Models
+*.pkl
+*.joblib
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual envs
+venv/
+.venv/
+
+# Datasets
+data/
+EEG/
+MRI/
+Speech/
